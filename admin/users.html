@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - Admin Panel</title>
+    <link rel="stylesheet" href="../frontend/css/style.css">
+    <link rel="stylesheet" href="../frontend/css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="admin-sidebar">
+            <h2>Admin Panel</h2>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="companies.html">Companies</a></li>
+                <li><a href="users.html" class="active">Users</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </aside>
+        <main class="admin-main">
+            <div class="admin-header">
+                <h1>Manage Users</h1>
+                <input type="text" id="userSearch" placeholder="Search users..." style="padding: 0.5rem; border-radius: 4px; border: 1px solid #ddd;">
+            </div>
+            
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Joined</th>
+                        <th>Bookings</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="usersList">
+                    <!-- Users will be loaded here -->
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <script src="../frontend/js/app.js"></script>
+</body>
+</html>

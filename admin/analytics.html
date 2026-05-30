@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - Admin Panel</title>
+    <link rel="stylesheet" href="../frontend/css/style.css">
+    <link rel="stylesheet" href="../frontend/css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="admin-sidebar">
+            <h2>Admin Panel</h2>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="companies.html">Companies</a></li>
+                <li><a href="users.html">Users</a></li>
+                <li><a href="analytics.html" class="active">Analytics</a></li>
+                <li><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </aside>
+        <main class="admin-main">
+            <div class="admin-header">
+                <h1>Analytics & Reports</h1>
+            </div>
+            
+            <div class="widgets">
+                <div class="widget">
+                    <h3>Bookings This Month</h3>
+                    <p id="monthlyBookings">0</p>
+                </div>
+                <div class="widget">
+                    <h3>Revenue This Month</h3>
+                    <p id="monthlyRevenue">$0</p>
+                </div>
+                <div class="widget">
+                    <h3>Average Occupancy</h3>
+                    <p id="avgOccupancy">0%</p>
+                </div>
+                <div class="widget">
+                    <h3>New Users This Month</h3>
+                    <p id="newUsers">0</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../frontend/js/app.js"></script>
+    <script src="js/analytics.js"></script>
+</body>
+</html>

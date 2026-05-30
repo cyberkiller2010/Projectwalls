@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Buses - Projectwalls</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Projectwalls</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="buses.html">Buses</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Available Buses</h1>
+        <div class="search-filters">
+            <input type="text" placeholder="From" id="fromLocation">
+            <input type="text" placeholder="To" id="toLocation">
+            <input type="date" id="travelDate">
+            <button class="btn btn-primary">Search</button>
+        </div>
+        <div id="busesList" class="buses-container">
+            <!-- Buses will be loaded here -->
+        </div>
+    </main>
+
+    <script src="js/buses.js"></script>
+</body>
+</html>
